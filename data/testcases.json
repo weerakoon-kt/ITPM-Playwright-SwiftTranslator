@@ -1,0 +1,244 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "name": "Convert a short daily request phrase",
+    "type": "positive",
+    "input": "mata vathura boothalayak bonna dhenna.",
+    "expectedContains": "වතුර"
+  },
+  {
+    "id": "Pos_Fun_0002",
+    "name": "Long mixed-language input with slang",
+    "type": "positive",
+    "input": "adha mama udheema office yanna hadhana kota vahina nisaa bus eka late vunaa, ehema vunoth mama manager ta kool ekak dhiila situation eka explain karalaa mama meeting ekata enna permission ekak gannavaa, machan uba office ekata aavadha?",
+    "expectedContains": "උදේම"
+  },
+  {
+    "id": "Pos_Fun_0003",
+    "name": "Convert a short compound  greeting phrase",
+    "type": "positive",
+    "input": "AAyuboovan, mama siril guNathilaka",
+    "expectedContains": "ආයුබෝවන්"
+  },
+  {
+    "id": "Pos_Fun_0004",
+    "name": "Coneverts  a medium daily pharse in compound negative form",
+    "type": "positive",
+    "input": "mama gedhara edhdhi oyaa 7.30 p.m ta naethi unoth mama tharaha venavaa.",
+    "expectedContains": "ගෙදර"
+  },
+  {
+    "id": "Pos_Fun_0005",
+    "name": "Convert \na short \nsimple formal request phrase",
+    "type": "positive",
+    "input": "karuNaakaralaa\n mata magee paeena dhenna.",
+    "expectedContains": "කරුණාකරලා"
+  },
+  {
+    "id": "Pos_Fun_0006",
+    "name": "Coneverts  \na medium\n dailyfuture compound pharse",
+    "type": "positive",
+    "input": "mata nidhimathayi, \nmama mee vaeda tika heta karalaa dhennam.",
+    "expectedContains": "නිදිමතයි"
+  },
+  {
+    "id": "Pos_Fun_0007",
+    "name": "Convert \na short \nsimple english+singlish imperactive phrase",
+    "type": "positive",
+    "input": "oyaa adha lectures enne nadhdha?,\n vahaama lectures enna.",
+    "expectedContains": "ඔයා"
+  },
+  {
+  "id": "Pos_Fun_0008",
+  "name": "Convert a short simple imperative formal phrase",
+  "type": "positive",
+  "input": "karuNaakara bas eken bahinna.",
+  "expectedContains": "බහින්න"
+}
+,
+  {
+    "id": "Pos_Fun_0009",
+    "name": "Coneverts  \na medium\n daily positive response pharse",
+    "type": "positive",
+    "input": "hari mama meeka karala dhennam,\n eeka podi vaedaknee.",
+    "expectedContains": "හරි"
+  },
+  {
+    "id": "Pos_Fun_0010",
+    "name": "Coneverts  \na medium\n daily informal compound pharse",
+    "type": "positive",
+    "input": "kata vahan varenko, mata meeka karalaa dhiipan.",
+    "expectedContains": "වහන්"
+  },
+  {
+    "id": "Pos_Fun_0011",
+    "name": "large phrase with\nsinglish+ english and multiple compound phrase",
+    "type": "positive",
+    "input": "adha udhenma mata hari amaru nisaa nindha giyaa,\n alarm eka ahune nathi nisaa naegitinna puluvan vune naehae, eeth bus ekata velavata enna puluvan unaa.",
+    "expectedContains": "උදෙන්ම"
+  },
+  {
+    "id": "Pos_Fun_0012",
+    "name": "Convert \na short \nsimple negative phrase",
+    "type": "positive",
+    "input": "mata kanna amaaruyinee.",
+    "expectedContains": "කන්න"
+  },
+  {
+    "id": "Pos_Fun_0013",
+    "name": "Coneverts  \na medium\n daily greeting, negative form pharse",
+    "type": "positive",
+    "input": "suBha udhaeesanak!, \nadha pansal yanna baehae vagee.",
+    "expectedContains": "සුභ"
+  },
+  {
+  "id": "Pos_Fun_0014",
+  "name": "Convert a short simple question phrase",
+  "type": "positive",
+  "input": "adha dhesaembar 10 veni iridhaa needha ?",
+  "expectedContains": "දෙසැම්බර්"
+},
+
+{
+  "id": "Pos_Fun_0015",
+  "name": "Sentence asking someone to come",
+  "type": "positive",
+  "input": "enawada? ikmanata.",
+  "expectedContains": "ඉක්මනට"
+},
+{
+    "id": "Pos_Fun_0016",
+    "name": "Convert \na short \nsimple informal phrase",
+    "type": "positive",
+    "input": "mehe varenko vaedak pennanna.",
+    "expectedContains": "මෙහෙ"
+  },
+  {
+    "id": "Pos_Fun_0017",
+    "name": "Coneverts  \na medium\n daily request compound pharse",
+    "type": "positive",
+    "input": "mee bro, mata udhavvak oone, \nmata mee code eka explain karanna puluvandha?",
+    "expectedContains": "උදව්වක්"
+  },
+  {
+  "id": "Pos_Fun_0018",
+  "name": "Sentence asking if someone is free",
+  "type": "positive",
+  "input": "oyaa dan free da?",
+  "expectedContains": "free"
+},
+  {
+    "id": "Pos_Fun_0019",
+    "name": "large singlish+ english\ncompound pharse",
+    "type": "positive",
+    "input": "ee bro mata iiyee leda vuna velaavee uba mata maara help ekak dhunne,\n mama eeka kavadhaavath amathaka karanne naee, ee nisa adha mata tikak ledee hodhayi.",
+    "expectedContains": "ඊයේ"
+  },
+  {
+    "id": "Pos_Fun_0020",
+    "name": "Coneverts  \na medium\n daily greeting question pharse",
+    "type": "positive",
+    "input": "hello uncle, kohomadha oyaage saepa saniipa\n, hodhin innava needha?",
+    "expectedContains": "කොහොමද"
+  },
+  {
+    "id": "Pos_Fun_0021",
+    "name": "Coneverts  \na medium\n daily request pharse",
+    "type": "positive",
+    "input": "mama iiyee gedhara gihilla aave,\n eeka nisaa thamayi dhaen enna parakku unee, sorry",
+    "expectedContains": "ඊයේ"
+  },
+  {
+    "id": "Pos_Fun_0022",
+    "name": "Coneverts  \na medium\n daily sinhala+englishfuture tense pharse",
+    "type": "positive",
+    "input": "mama adha campus gihilla, \n heta havasa lectures ivara velaa ikmanata ennam ammee.",
+    "expectedContains": "ගිහිල්ල"
+  },
+  {
+  "id": "Pos_Fun_0023",
+  "name": "Convert a short simple phrase with abbreviations and short words",
+  "type": "positive",
+  "input": "oya enawada ada?",
+  "expectedContains": "එන"
+}
+,
+  {
+    "id": "Pos_UI_0024",
+    "name": "Sinhala output \nupdates \nautomatically \nin real-time",
+    "type": "positive",
+    "input": "mama bath kanna yanavaa",
+    "expectedContains": "බත්"
+  },
+  {
+    "id": "Neg_Fun_0001",
+    "name": "Convert a\n short \nsimple  singlish phrase with symbols",
+    "type": "negative",
+    "input": "mama kaeema<< ivvaa.",
+    "expectedContains": "<<"
+  },
+  {
+    "id": "Neg_Fun_0002",
+    "name": "Convert a\n short \nsimple phrase with multipl punchuation marks",
+    "type": "negative",
+    "input": "mata harima ??<kanagaatuyii.",
+    "expectedContains": "??"
+  },
+  {
+    "id": "Neg_Fun_0003",
+    "name": "Coneverts  \na medium singlish\n daily pharse with multiple symbols",
+    "type": "negative",
+    "input": "mama iiyee raee&& vaedakaradhdhi,\n loku sadhdhayak ahunaa####.",
+    "expectedContains": "##"
+  },
+  {
+    "id": "Neg_Fun_0004",
+    "name": "large phrase with\nsinglish and multiple symbols \nwithout spacing",
+    "type": "negative",
+    "input": "adha api family 001ekath ekka Colombo trip ekakatagiyaa,\n passe shopping mall ekakathulata gihin kaeema kala 12.30 p.m vedhdhi podi relax ekak aran @@#chill ekee hitiyaa.",
+    "expectedContains": "@@"
+  },
+  {
+    "id": "Neg_Fun_0005",
+    "name": "Coneverts  \na medium\n greeting with multiple symbols and punchuation marks",
+    "type": "negative",
+    "input": "Aayuboovan,$$^\n apee gedharata saadharayen piligannavaa??!!!.",
+    "expectedContains": "??"
+  },
+  {
+    "id": "Neg_Fun_0006",
+    "name": "Coneverts  \na medium\n daily pharse with multiple symbols and without spacing",
+    "type": "negative",
+    "input": "mata bayayi,\n mamagedhara yanavaa())).",
+    "expectedContains": ","
+  },
+  {
+    "id": "Neg_Fun_0007",
+    "name": "Coneverts  \na medium \n informal pharse with multiple numbers",
+    "type": "negative",
+    "input": "mehe varen yakoo90000,\n baya venna epaa.",
+    "expectedContains": ","
+  },
+  {
+    "id": "Neg_Fun_0008",
+    "name": "Convert a\n short \nsimple phrase embeded with multiple symbols.",
+    "type": "negative",
+    "input": "hari eekata kamak naee@@@@.",
+    "expectedContains": "@@"
+  },
+  {
+    "id": "Neg_Fun_0009",
+    "name": "Coneverts  \na medium\n formal pharse without spacing and multiple numbers.",
+    "type": "negative",
+    "input": "karuNaakaralaa @@ mata22magee \nvidhihata inna dhenna",
+    "expectedContains": "@@"
+  },
+  {
+  "id": "Neg_UI_0010",
+  "name": "Submit empty input and verify no translation is produced",
+  "type": "negative",
+  "input": "",
+  "expectedContains": "අ"
+}
+
+]
